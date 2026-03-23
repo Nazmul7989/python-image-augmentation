@@ -4,9 +4,9 @@ import os
 import glob
 
 # ১. সেটিংস (আপনার ফোল্ডার পাথ এখানে দিন)
-input_folder = './images/corneal_opacity'  # যেখানে আপনার ২০টি ছবি আছে
-output_folder = './dataset/corneal_opacity'  # যেখানে ২০০টি ছবি সেভ হবে
-images_to_generate_per_image = 10  # প্রতিটি ছবি থেকে ১০টি করে তৈরি হবে
+input_folder = './images/prolapse_of_anus'  # যেখানে আপনার ২০টি ছবি আছে
+output_folder = './dataset/prolapse_of_anus'  # যেখানে ২০০টি ছবি সেভ হবে
+images_to_generate_per_image = 9  # প্রতিটি ছবি থেকে ১০টি করে তৈরি হবে
 
 # আউটপুট ফোল্ডার না থাকলে তৈরি করা
 if not os.path.exists(output_folder):
